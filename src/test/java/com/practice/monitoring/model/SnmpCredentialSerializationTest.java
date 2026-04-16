@@ -10,7 +10,7 @@ import java.io.IOException;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @JsonTest
-public class SnmpCredentialDeserializationTest {
+public class SnmpCredentialSerializationTest {
     
     @Autowired
     JacksonTester<SnmpCredential> json;
